@@ -1,0 +1,3 @@
+De que color es el Pasto?
+A. Rojo     B. Naranja
+C. Lila     D. Verde

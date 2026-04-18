@@ -1,0 +1,3 @@
+Cual es la derivada de x²?
+A) x      B) 2x 
+C) x²     D) 2

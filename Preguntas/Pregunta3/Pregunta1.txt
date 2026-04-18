@@ -1,0 +1,3 @@
+Cual es la capital de Francia?
+A) Madrid     B) Roma
+C) Paris      D) Berlin

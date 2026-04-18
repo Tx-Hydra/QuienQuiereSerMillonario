@@ -1,0 +1,3 @@
+Que numero es primo?
+A) 9       B) 15
+C) 17      D) 21
